@@ -1,4 +1,4 @@
-#QueryCraft
+# QueryCraft
 
 ## 🏠 Home / Project Overview
 
