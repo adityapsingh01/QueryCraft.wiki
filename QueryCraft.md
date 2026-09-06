@@ -1,3 +1,5 @@
+#QueryCraft
+
 ## 🏠 Home / Project Overview
 
 ### What is QueryCraft?
